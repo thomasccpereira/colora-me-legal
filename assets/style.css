@@ -1,0 +1,67 @@
+@font-face {
+  font-family: 'Newsreader';
+  src: url('newsreader.woff2') format('woff2');
+  font-weight: 200 800;
+  font-display: swap;
+}
+
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+:root {
+  --surface:  #F3EDE3;
+  --card:     #FAF6EE;
+  --hairline: #DCD3C4;
+  --ink:      #2A211A;
+  --muted:    #5A4C40;
+  --faint:    #6E6055;
+  --accent:   #A8542F;
+}
+
+body {
+  background: var(--surface);
+  color: var(--ink);
+  font-family: -apple-system, system-ui, 'Segoe UI', Roboto, sans-serif;
+  padding: 40px 20px 80px;
+}
+
+.wrapper { max-width: 600px; margin: 0 auto; }
+
+header { text-align: center; margin-bottom: 32px; }
+.app-icon { width: 64px; height: 64px; margin-bottom: 12px; }
+.app-label { font-size: 15px; font-weight: 600; color: var(--muted); }
+h1 {
+  font-family: 'Newsreader', ui-serif, Georgia, serif;
+  font-size: 36px;
+  font-weight: 500;
+  letter-spacing: -0.02em;
+  line-height: 1.15;
+  margin-top: 4px;
+}
+.date { font-size: 14px; color: var(--faint); margin-top: 8px; }
+
+main {
+  background: var(--card);
+  border: 1px solid var(--hairline);
+  border-radius: 20px;
+  padding: 28px 24px;
+}
+
+section + section { margin-top: 26px; }
+h2 {
+  font-family: 'Newsreader', ui-serif, Georgia, serif;
+  font-size: 21px;
+  font-weight: 600;
+  line-height: 1.25;
+  margin-bottom: 6px;
+}
+p, li { font-size: 16px; line-height: 1.6; color: var(--muted); }
+p + p { margin-top: 10px; }
+ul { margin-top: 6px; padding-left: 20px; }
+li { padding: 3px 0; }
+li::marker { color: var(--accent); }
+strong { color: var(--ink); font-weight: 600; }
+
+a { color: var(--accent); font-weight: 600; text-underline-offset: 2px; }
+
+footer { text-align: center; margin-top: 24px; }
+footer p { font-size: 14px; color: var(--faint); }
